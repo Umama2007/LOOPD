@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>You're Invited — LOOPD</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/variables.css">
+<link rel="stylesheet" href="/css/global.css">
+<link rel="stylesheet" href="/css/components.css">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="stylesheet" href="/css/responsive.css">
+</head>
+<body>
+<div class="invite-shell">
+  <div class="blob" style="width:360px;height:360px;background:#C7F36B;top:-80px;right:-100px;"></div>
+  <div class="blob" style="width:320px;height:320px;background:#A78BFA;bottom:-100px;left:-100px;"></div>
+  <div id="invite-root" style="position:relative; z-index:2; width:100%; max-width:400px;">
+    <div class="state-block"><span class="spinner spinner-lg"></span></div>
+  </div>
+</div>
+
+<script src="/js/api.js"></script>
+<script src="/js/common.js"></script>
+<script src="/js/invite.js"></script>
+<script>LoopdInvite.init();</script>
+</body>
+</html>
